@@ -119,7 +119,7 @@ y = 9   ##########
 | 1 |Player.cs|TakeDamage|здоровье уходило даже ниже 0|добавлена проверка if (Health < 0) Health = 0|
 | 2 |Monster.cs|IsAlive|монстр с 0 HP считался живым (Health >= 0)|заменили условие на Health > 0|
 | 3 |Inventory.cs|Add|при полной сумке программа падала с IndexOutOfRangeException (условие Count > Capacity)|заменили условие на Count >= Capacity|
-| 4 | | | | |
+| 4 |Combat.cs|Damage|вычитание стояло наоборот (armor - attack), урон считался неправильно|заменили на attack - armor|
 
 ## Как выполнить
 
